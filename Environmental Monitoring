@@ -60,20 +60,20 @@ void loop() {
 
   // Serial diagnostics
   if (isnan(temp1) || isnan(hum1)) {
-    Serial.println("Sensor 1 read failed!");
+    Serial.println("External Sensor read failed!");
   }
 
   if (isnan(temp2) || isnan(hum2)) {
-    Serial.println("Sensor 2 read failed!");
+    Serial.println("Internal Sensor read failed!");
   }
 
-  Serial.print("Sensor 1  Temp: ");
+  Serial.print("External  Temp: ");
   Serial.print(temp1);
   Serial.print(" C   Humidity: ");
   Serial.print(hum1);
   Serial.println(" %");
 
-  Serial.print("Sensor 2  Temp: ");
+  Serial.print("Internal  Temp: ");
   Serial.print(temp2);
   Serial.print(" C   Humidity: ");
   Serial.print(hum2);
